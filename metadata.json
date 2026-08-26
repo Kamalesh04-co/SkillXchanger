@@ -1,0 +1,6 @@
+{
+  "name": "SkillXchanger",
+  "description": "Peer-to-peer skill exchange platform to teach what you know and learn what you want.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
